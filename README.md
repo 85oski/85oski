@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm Oskar! 👋
 
-<!--
-**85oski/85oski** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🦀 Rust & Fullstack Developer | Technical Specialist
 
-Here are some ideas to get you started:
+I'm a **Technical Programmer** student from Poland 🇵🇱. I specialize in building high-performance web applications, currently focusing on the **Rust ecosystem** and clean systems architecture.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech Stack
+
+* **Frontend:** NextJS, NuxtJS, Rust (Dioxus), TypeScript 💎
+* **Systems:** Rust, Node.js 🦀
+* **Data:** SQL & Database Management 📊
+* **Workflow:** pnpm, Git 🛠️
+
+## 🏆 Key Achievements
+
+* **93% Score** on National INF.03 Exam (Programming & Databases) ✍️
+* **Erasmus+ Internship** in Malaga, Spain 🇪🇸
+* **Top Grade (6/6)** for international professional practice 🎖️
+
+## 📂 Featured Projects
+
+* **[Portfolio](https://85oski.github.io/website-about-me/)** – Built with **Rust & Dioxus** 🦀
+* **[Rust Explorations](https://github.com/85oski)** – High-performance systems experiments ⚡
+
+## 🌱 Current Focus
+
+* Mastering **Rust** for fullstack development 🏎️
+* Deepening systems architecture knowledge 🧠
+* Open for **Internship / Junior** roles! 💼
+
+### ⚡ Fun Fact
+Fan of **Mercedes-Benz** 🏎️, retro consoles 🎮 and coding to **Bring Me The Horizon, Deftones & Linkin Park** 🤘
